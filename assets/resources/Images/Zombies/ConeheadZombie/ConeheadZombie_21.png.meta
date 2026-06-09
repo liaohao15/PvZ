@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "cc0a84d5-f38d-412b-8ce5-4b44f079929e",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 166,
+  "height": 144,
+  "platformSettings": {},
+  "subMetas": {
+    "ConeheadZombie_21": {
+      "ver": "1.0.6",
+      "uuid": "5588963f-093b-40b6-b498-61ed78dd85a5",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "cc0a84d5-f38d-412b-8ce5-4b44f079929e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 35.5,
+      "offsetY": -2,
+      "trimX": 81,
+      "trimY": 5,
+      "width": 75,
+      "height": 138,
+      "rawWidth": 166,
+      "rawHeight": 144,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

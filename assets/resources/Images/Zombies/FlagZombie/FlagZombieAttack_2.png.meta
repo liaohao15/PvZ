@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "81b53d9c-ff41-4acc-ba8b-22ce37759bf4",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 166,
+  "height": 144,
+  "platformSettings": {},
+  "subMetas": {
+    "FlagZombieAttack_2": {
+      "ver": "1.0.6",
+      "uuid": "ec7f6d37-0bf3-4ae5-8713-8725a34a7e3e",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "81b53d9c-ff41-4acc-ba8b-22ce37759bf4",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 24.5,
+      "offsetY": 0,
+      "trimX": 56,
+      "trimY": 1,
+      "width": 103,
+      "height": 142,
+      "rawWidth": 166,
+      "rawHeight": 144,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

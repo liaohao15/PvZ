@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "67669647-8f06-493f-bc78-52761c3642aa",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 75,
+  "height": 55,
+  "platformSettings": {},
+  "subMetas": {
+    "PotatoMine_7": {
+      "ver": "1.0.6",
+      "uuid": "aaac7036-0109-4d7e-89c1-f3c63cce3eb9",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "67669647-8f06-493f-bc78-52761c3642aa",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": -1,
+      "trimX": 1,
+      "trimY": 2,
+      "width": 74,
+      "height": 53,
+      "rawWidth": 75,
+      "rawHeight": 55,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

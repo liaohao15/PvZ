@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "79b08109-f27f-49cb-a4a8-ae4e554bc0c9",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 73,
+  "height": 87,
+  "platformSettings": {},
+  "subMetas": {
+    "Torchwood_7": {
+      "ver": "1.0.6",
+      "uuid": "ff1b660c-f52f-4a10-bcec-ad34c9f7ecc1",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "79b08109-f27f-49cb-a4a8-ae4e554bc0c9",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": 0,
+      "trimX": 1,
+      "trimY": 1,
+      "width": 70,
+      "height": 85,
+      "rawWidth": 73,
+      "rawHeight": 87,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

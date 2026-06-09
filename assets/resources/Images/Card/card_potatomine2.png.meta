@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "40bd3b37-14b4-46fc-970c-e006542df544",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 50,
+  "height": 70,
+  "platformSettings": {},
+  "subMetas": {
+    "card_potatomine2": {
+      "ver": "1.0.6",
+      "uuid": "aa019086-3750-433f-a43a-e7fb7dd868f8",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "40bd3b37-14b4-46fc-970c-e006542df544",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 50,
+      "height": 70,
+      "rawWidth": 50,
+      "rawHeight": 70,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

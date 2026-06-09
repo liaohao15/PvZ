@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "563a3c4e-30b5-4b9e-9404-2eada39a0f31",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 700,
+  "height": 116,
+  "platformSettings": {},
+  "subMetas": {
+    "PvZ_Logo": {
+      "ver": "1.0.6",
+      "uuid": "7eca94a5-52b9-4d31-a7b6-4e20465b3ed9",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "563a3c4e-30b5-4b9e-9404-2eada39a0f31",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -7,
+      "offsetY": 0,
+      "trimX": 85,
+      "trimY": 0,
+      "width": 516,
+      "height": 116,
+      "rawWidth": 700,
+      "rawHeight": 116,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

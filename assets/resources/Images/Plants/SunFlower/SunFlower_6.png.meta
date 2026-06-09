@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "5b5d9b70-f3c5-4425-ae81-ca9a1414dd7c",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 73,
+  "height": 74,
+  "platformSettings": {},
+  "subMetas": {
+    "SunFlower_6": {
+      "ver": "1.0.6",
+      "uuid": "134301b0-a09d-4b3d-9e0c-0785285938e1",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "5b5d9b70-f3c5-4425-ae81-ca9a1414dd7c",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 4,
+      "offsetY": -3,
+      "trimX": 9,
+      "trimY": 6,
+      "width": 63,
+      "height": 68,
+      "rawWidth": 73,
+      "rawHeight": 74,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

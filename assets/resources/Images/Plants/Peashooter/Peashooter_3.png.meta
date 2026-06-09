@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "771d443b-20e6-40fb-9464-ae05feb97578",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 71,
+  "height": 71,
+  "platformSettings": {},
+  "subMetas": {
+    "Peashooter_3": {
+      "ver": "1.0.6",
+      "uuid": "78d65e18-3f8a-4722-a093-3d6556b5ddaf",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "771d443b-20e6-40fb-9464-ae05feb97578",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 2,
+      "offsetY": -2,
+      "trimX": 6,
+      "trimY": 4,
+      "width": 63,
+      "height": 67,
+      "rawWidth": 71,
+      "rawHeight": 71,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

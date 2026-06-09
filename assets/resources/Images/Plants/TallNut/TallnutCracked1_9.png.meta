@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "f04a086b-866b-419e-a2f7-86cef7cddd3a",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 83,
+  "height": 119,
+  "platformSettings": {},
+  "subMetas": {
+    "TallnutCracked1_9": {
+      "ver": "1.0.6",
+      "uuid": "9c2675be-ed9f-4020-bd0a-4dc8becc8107",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "f04a086b-866b-419e-a2f7-86cef7cddd3a",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": -0.5,
+      "trimX": 2,
+      "trimY": 1,
+      "width": 80,
+      "height": 118,
+      "rawWidth": 83,
+      "rawHeight": 119,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

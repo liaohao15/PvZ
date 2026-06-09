@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "a132f3ed-0ac4-43e0-b13c-77b95c247c76",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 343,
+  "height": 62,
+  "platformSettings": {},
+  "subMetas": {
+    "FumeShroomBullet_7": {
+      "ver": "1.0.6",
+      "uuid": "9c5f195e-7ed3-48b1-b450-c5466648f209",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "a132f3ed-0ac4-43e0-b13c-77b95c247c76",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 10.5,
+      "offsetY": 0,
+      "trimX": 25,
+      "trimY": 2,
+      "width": 314,
+      "height": 58,
+      "rawWidth": 343,
+      "rawHeight": 62,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

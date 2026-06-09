@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "e363bbca-0643-4111-8abd-9e4804aa4548",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 166,
+  "height": 144,
+  "platformSettings": {},
+  "subMetas": {
+    "BucketheadZombieAttack_3": {
+      "ver": "1.0.6",
+      "uuid": "8e4cd957-a784-450e-8f25-a15304fd86e6",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "e363bbca-0643-4111-8abd-9e4804aa4548",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 12.5,
+      "offsetY": -4.5,
+      "trimX": 56,
+      "trimY": 10,
+      "width": 79,
+      "height": 133,
+      "rawWidth": 166,
+      "rawHeight": 144,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}
