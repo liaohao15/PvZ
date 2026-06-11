@@ -4,6 +4,9 @@ enum recordKey{
 }
 
 export default class Sound  {
+    static playMusic(arg0: string) {
+        throw new Error("Method not implemented.");
+    }
 	/**
      * 单例
      */
